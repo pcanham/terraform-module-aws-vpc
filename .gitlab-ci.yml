@@ -1,5 +1,5 @@
 ---
 include:
-  - component: gitlab.localrealm.net/automation/gitlabci-templates/terraform-module@0.1.42
+  - component: gitlab.localrealm.net/automation/gitlabci-templates/terraform-module@6ff1c14731a3e8d7b84226da8591475e1a7dd259 # 0.1.42
     inputs:
       module_name: aws-vpc
